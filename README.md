@@ -37,6 +37,11 @@ The project brings together a data mining workflow, a saved **Random Forest Regr
 - **Model status and health endpoint** for backend checks
 - **Saved model inference** — no retraining required to run the web application
 
+![TrafficFlow AI Home Page](screenshots/01-home-page.png)
+![Traffic Prediction Form](screenshots/02-prediction-form.png)
+![Traffic Prediction Insights](screenshots/03-insights.png)
+
+
 ## 📊 Dataset and prediction inputs
 
 **Dataset:** Metro Interstate Traffic Volume dataset, containing historical observations of hourly traffic volume together with weather and calendar information.
